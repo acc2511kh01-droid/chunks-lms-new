@@ -1,0 +1,6 @@
+{
+  "name": "Chunks Scoring",
+  "description": "Teacher-observed Focus & Awareness scoring platform with real-time probe telemetry and spectrum analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
